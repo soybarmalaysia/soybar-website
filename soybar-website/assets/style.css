@@ -269,3 +269,7 @@ html[lang^="zh"] .big-num,html[lang^="zh"] .big-unit,html[lang^="zh"] .big-extra
 @media (max-width:900px){.item .packs{font-size:22px;padding:6px 16px}}
 @media (max-width:420px){.item .packs{font-size:18px;padding:5px 12px}}
 .cat-head p{max-width:760px;line-height:1.7}.cat-head p strong{color:var(--ink)}
+/* pack size labels: a little smaller */
+.item .packs{font-size:19px;padding:6px 16px;margin-top:12px}
+@media (max-width:900px){.item .packs{font-size:17px;padding:5px 14px}}
+@media (max-width:420px){.item .packs{font-size:15px;padding:4px 11px}}
