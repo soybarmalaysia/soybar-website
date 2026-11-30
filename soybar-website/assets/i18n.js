@@ -91,7 +91,7 @@
     "products.title": "我们的产品",
     "products.sub": "供应咖啡馆、餐厅、咖啡店、酒店和小贩摊位。",
     "cat.soy": "豆浆",
-    "cat.drinks": "特色饮品",
+    "cat.drinks": "凉茶饮品",
     "cat.cups": "即饮杯装",
     "cat.powder": "预拌粉",
     "cat.syrup": "糖浆",
