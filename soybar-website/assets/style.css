@@ -186,3 +186,42 @@ html[lang^="zh"] .zh-note{display:block;margin:0 0 32px;padding:14px 18px;border
 .cat-block.soft .item .packs{background:#FFFFFF;border:1px solid var(--line)}
 @media (max-width:900px){.item-grid{grid-template-columns:repeat(2,1fr);gap:16px}.cat-block{padding:48px 0}}
 @media (max-width:420px){.item-grid{gap:12px}.item-body{padding:12px 14px 16px}.item h3{font-size:16px}.item .alt-name{font-size:13px}}
+
+/* B2: colour bands using the exact Soybar logo colours (yellow, orange, coral, teal) */
+:root{--yellow:#F8D030;--orange:#F09028;--coral:#F07858;--teal:#40C0B0;
+ --t-yellow:#FFF1BC;--t-orange:#FFDDB5;--t-coral:#FCD6CA;--t-teal:#CDEFEA}
+.site-header{border-bottom:0}
+.site-header::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:4px;
+ background:linear-gradient(90deg,var(--yellow) 0 25%,var(--orange) 25% 50%,var(--coral) 50% 75%,var(--teal) 75% 100%)}
+.hero,.page-head{background:linear-gradient(120deg,var(--t-yellow) 0%,var(--t-orange) 40%,var(--t-coral) 70%,var(--t-teal) 100%);border-bottom:0}
+.facts{border:0}
+.facts .wrap{max-width:none;padding:0;gap:0}
+.fact{padding:26px 28px}
+.fact:nth-child(1){background:var(--yellow)}.fact:nth-child(2){background:var(--orange)}
+.fact:nth-child(3){background:var(--coral)}.fact:nth-child(4){background:var(--teal)}
+.fact span{color:#1A1A1A;opacity:.8}
+#soy-milk{background:var(--t-yellow)}
+#drinks{background:var(--t-orange)}
+#daily-plus{background:var(--t-coral)}
+#powder{background:var(--t-teal)}
+#syrups{background:var(--t-yellow)}
+.cat-block+.cat-block:not(.soft){border-top:0}
+.cat-head .dot{width:14px;height:14px}
+.block.soft{background:var(--t-teal)}
+.card{background:#FFF;border:0;border-top:5px solid var(--yellow);box-shadow:0 2px 14px rgba(0,0,0,.06)}
+.cards .card:nth-child(2){border-top-color:var(--orange)}.cards .card:nth-child(3){border-top-color:var(--coral)}
+.cards .card:nth-child(4){border-top-color:var(--teal)}
+.item{background:#FFF;border:0;box-shadow:0 3px 16px rgba(0,0,0,.07)}
+.item .packs,.cat-block.soft .item .packs{background:var(--t-yellow);border:0}
+#drinks .item .packs{background:var(--t-orange)}#daily-plus .item .packs{background:var(--t-coral)}#powder .item .packs{background:var(--t-teal)}
+.cat-nav a:nth-child(1){background:var(--yellow);border-color:var(--yellow)}
+.cat-nav a:nth-child(2){background:var(--orange);border-color:var(--orange)}
+.cat-nav a:nth-child(3){background:var(--coral);border-color:var(--coral)}
+.cat-nav a:nth-child(4){background:var(--teal);border-color:var(--teal)}
+.cat-nav a:nth-child(5){background:#FFF}
+.sample{border:0;box-shadow:0 2px 14px rgba(0,0,0,.06)}
+.site-footer{position:relative;background:#1A1A1A;color:#BDBDBD;border:0}
+.site-footer::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;
+ background:linear-gradient(90deg,var(--yellow) 0 25%,var(--orange) 25% 50%,var(--coral) 50% 75%,var(--teal) 75% 100%)}
+.footer-links a{color:#EDEDED}
+@media (max-width:900px){.fact{padding:20px}}
