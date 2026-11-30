@@ -77,7 +77,7 @@
     "hero.eyebrow": "Soybar Malaysia · 吉隆坡",
     "hero.title": "您值得信赖的新鲜饮品供应伙伴。",
     "hero.lead": "我们在吉隆坡自家生产新鲜豆浆和凉茶饮品，供应巴生谷各地的咖啡馆、餐厅、咖啡店、酒店和小贩摊位，同时提供即饮杯装、预拌粉和糖浆。",
-    "hero.order": "立即 WhatsApp 预约",
+    "hero.order": "立即 WhatsApp 联系",
     "hero.see": "查看产品",
     "hero.alt": "Soybar 豆浆、凉茶饮品、DAILY+ 即饮杯装、预拌粉及糖浆",
 
