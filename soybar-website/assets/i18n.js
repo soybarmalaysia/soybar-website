@@ -4,7 +4,7 @@
 (function () {
   var ZH = {
     "title.home": "Soybar Malaysia · 吉隆坡新鲜豆浆及饮品供应商",
-    "desc.home": "Soybar Malaysia（SOYBAR (M) SDN. BHD.）为巴生谷的咖啡馆、餐厅、咖啡店、酒店和小贩摊位供应新鲜豆浆、凉茶饮品、即饮杯装、预拌粉和糖浆。WhatsApp 下单。",
+    "desc.home": "Soybar Malaysia（SOYBAR (M) SDN. BHD.）为巴生谷的咖啡馆、餐厅、咖啡店、酒店和小贩摊位供应新鲜豆浆、凉茶饮品、即饮杯装、预拌粉和糖浆。欢迎 WhatsApp 预约。",
     "title.privacy": "隐私声明 · Soybar Malaysia",
 
     "title.about": "我们的故事 · Soybar Malaysia",
@@ -52,7 +52,7 @@
     "about.v2.t": "自有配送团队",
     "about.v2.p": "我们的冷藏罗里每周 6 天按固定路线配送至巴生谷各地，让您清楚知道货什么时候到。",
     "about.v3.t": "专为餐饮业者而设",
-    "about.v3.p": "包装规格、即饮杯装及预拌粉都为咖啡馆、餐厅、咖啡店、酒店和小贩摊位而设。照您习惯的方式，用 WhatsApp 下单即可。",
+    "about.v3.p": "包装规格、即饮杯装及预拌粉都为咖啡馆、餐厅、咖啡店、酒店和小贩摊位而设。照您习惯的方式，WhatsApp 联系我们即可。",
 
     "prod.eyebrow": "批发供应",
     "prod.title": "我们的产品",
@@ -77,7 +77,7 @@
     "hero.eyebrow": "Soybar Malaysia · 吉隆坡",
     "hero.title": "您值得信赖的新鲜饮品供应伙伴。",
     "hero.lead": "我们在吉隆坡自家生产新鲜豆浆和凉茶饮品，供应巴生谷各地的咖啡馆、餐厅、咖啡店、酒店和小贩摊位，同时提供即饮杯装、预拌粉和糖浆。",
-    "hero.order": "WhatsApp 下单",
+    "hero.order": "立即 WhatsApp 预约",
     "hero.see": "查看产品",
     "hero.alt": "Soybar 豆浆、凉茶饮品、DAILY+ 即饮杯装、预拌粉及糖浆",
 
@@ -184,7 +184,7 @@
 
   var LINKS = {
     zh: {
-      "wa.order": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想下单"),
+      "wa.order": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想预约"),
       "wa.sample": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想预约试用"),
       "wa.catalogue": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想索取最新产品目录及价格")
     }
