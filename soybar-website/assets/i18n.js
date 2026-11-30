@@ -81,8 +81,8 @@
     "hero.see": "查看产品",
     "hero.alt": "Soybar 豆浆、凉茶饮品、DAILY+ 即饮杯装、预拌粉及糖浆",
 
-    "facts.shops.n": "约 500 家",
-    "facts.shops.t": "合作店铺",
+    "facts.shops.n": "超过 500 家",
+    "facts.shops.t": "我们供应的店铺",
     "facts.days.n": "每周 6 天",
     "facts.days.t": "固定路线配送",
     "facts.area.n": "巴生谷",
