@@ -7,8 +7,70 @@
     "desc.home": "Soybar Malaysia（SOYBAR (M) SDN. BHD.）为巴生谷的咖啡馆、餐厅、咖啡店、酒店和小贩摊位供应新鲜豆浆、凉茶饮品、即饮杯装、预拌粉和糖浆。WhatsApp 下单。",
     "title.privacy": "隐私声明 · Soybar Malaysia",
 
+    "title.about": "我们的故事 · Soybar Malaysia",
+    "title.products": "产品 · Soybar Malaysia",
+    "title.contact": "联系我们 · Soybar Malaysia",
+    "title.terms": "使用条款 · Soybar Malaysia",
+    "desc.about": "Soybar 于 2020 年从吉隆坡一个豆浆小摊起步，如今在自家中央厨房每日新鲜生产豆浆，供应巴生谷各地的餐饮业者。",
+    "desc.products": "新鲜豆浆、凉茶饮品、DAILY+ 即饮杯装、预拌粉及糖浆，供应巴生谷餐饮业者。",
+    "desc.contact": "通过 WhatsApp +60 17-735 1167 或 hq@soybar.com.my 联系 Soybar Malaysia。地址：A87, Jalan Tuanku 2, 57100 Kuala Lumpur。",
+    "desc.privacy": "SOYBAR (M) SDN. BHD. 依据《2010 年个人资料保护法令》处理个人资料的方式。",
+    "desc.terms": "soybar.com.my 网站使用条款。",
+
+    "nav.home": "首页",
+    "nav.about": "关于我们",
+    "footer.terms": "使用条款",
+    "terms.zhnote": "本使用条款目前提供英文及马来文版本。如有任何疑问，欢迎通过 WhatsApp 或电邮联系我们。",
+
+    "facts.litres.n": "44 万公升以上",
+    "facts.litres.t": "2026 年供应的豆浆",
+
+    "home.allproducts": "查看全部产品 →",
+    "home.cat.soy": "淡豆浆、浓豆浆及黑豆浆，5kg 和 10kg 包装。",
+    "home.cat.drinks": "龙眼罗汉果、洋参菊花及桔子酸梅，5L 包装。",
+    "home.cat.cups": "DAILY+ 500ml 杯装，共六种口味。",
+    "home.cat.powder": "冰豆花粉、即溶豆粉及豆腐花粉。",
+    "home.cat.syrup": "白糖、椰糖及姜糖糖浆。",
+    "home.story.eyebrow": "始于 2020 年",
+    "home.story.title": "从一个豆浆小摊，到自家中央厨房。",
+    "home.story.p": "Soybar 从吉隆坡一个小摊起步。如今我们在自家中央厨房每日新鲜生产豆浆，并以自有冷藏罗里配送至巴生谷各地的餐饮业者。",
+    "home.story.btn": "了解我们的故事",
+
+    "about.eyebrow": "公司背景",
+    "about.title": "我们的故事",
+    "about.lead": "Soybar 于 2020 年从吉隆坡一个豆浆小摊起步。如今我们是一家生产及批发供应商，为巴生谷各地的餐饮业者新鲜生产豆浆和饮品。",
+    "about.journey": "一路走来",
+    "tl.2020": "从吉隆坡一个豆浆小摊起步。",
+    "tl.2021": "供应扩展至 40 多个摊位。",
+    "tl.2022": "注册成立 SOYBAR (M) SDN. BHD.，并获媒体报道。",
+    "tl.2023": "在蒲种开设零售门市。",
+    "tl.2024": "设立中央厨房，以自有冷藏罗里送货。",
+    "tl.2026": "全力专注生产及批发供应，全年供应超过 44 万公升豆浆。",
+    "about.how": "我们的做法",
+    "about.v1.t": "每日新鲜生产",
+    "about.v1.p": "我们在吉隆坡自家中央厨房生产豆浆和饮品，每一次送货的味道都保持一致。",
+    "about.v2.t": "自有配送团队",
+    "about.v2.p": "我们的冷藏罗里每周 6 天按固定路线配送至巴生谷各地，让您清楚知道货什么时候到。",
+    "about.v3.t": "专为餐饮业者而设",
+    "about.v3.p": "包装规格、即饮杯装及预拌粉都为咖啡馆、餐厅、咖啡店、酒店和小贩摊位而设。照您习惯的方式，用 WhatsApp 下单即可。",
+
+    "prod.eyebrow": "批发供应",
+    "prod.title": "我们的产品",
+    "prod.lead": "在吉隆坡新鲜生产，供应巴生谷各地的咖啡馆、餐厅、咖啡店、酒店和小贩摊位。",
+    "prod.soy.p": "每日新鲜生产。淡豆浆口感清爽，浓豆浆香浓够 kaw。",
+    "prod.drinks.p": "传统凉茶饮品，冷藏即可直接出售。",
+    "prod.powder.p": "在您的厨房自制豆花和豆浆饮品。",
+    "prod.syrup.p": "用于豆浆、豆花及各类饮品调味。",
+    "prod.daily.title": "DAILY+ 即饮杯装",
+    "prod.daily.p": "500ml 封口杯装，放进冰柜即可出售。共六种口味：",
+    "prod.cta.t": "价格及产品目录",
+    "prod.cta.p": "欢迎通过 WhatsApp 索取最新产品目录及批发价格。",
+    "prod.cta.btn": "索取产品目录",
+
+    "contact.lead": "最快的联系方式是 WhatsApp。我们于星期一至星期六，早上 8 点至下午 5 点回复。",
+    "contact.hourslabel": "营业时间",
+
     "nav.products": "产品",
-    "nav.ordering": "订购方式",
     "nav.contact": "联系我们",
     "nav.whatsapp": "WhatsApp 联系",
 
@@ -39,7 +101,6 @@
     "p.amk": "龙眼罗汉果 (Air Mata Kucing) · 5L",
     "p.ginseng": "洋参菊花 (Ginseng Chrysanthemum) · 5L",
     "p.asam": "桔子酸梅 (Asam Boi) · 5L",
-    "c.size": "500ml DAILY+ 杯装",
     "c.original": "原味豆浆",
     "c.black": "黑豆浆",
     "c.cincau": "仙草豆浆",
@@ -52,7 +113,6 @@
     "s.white": "白糖 (White Sugar) · 1.8kg",
     "s.melaka": "椰糖 (Gula Melaka) · 1.8kg",
     "s.ginger": "姜糖 (Ginger Sugar) · 1.8kg",
-    "products.note": "最新产品目录及价格，欢迎通过 WhatsApp 询问。",
 
     "order.title": "订购流程",
     "order.1.t": "通过 WhatsApp 联系我们",
@@ -73,14 +133,14 @@
     "contact.email": "电邮",
 
     "footer.privacy": "隐私声明",
-    "footer.home": "首页",
     "privacy.zhnote": "本隐私声明目前提供英文及马来文版本。如有任何疑问，欢迎通过 WhatsApp 或电邮联系我们。"
   };
 
   var LINKS = {
     zh: {
       "wa.order": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想下单"),
-      "wa.sample": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想预约试用")
+      "wa.sample": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想预约试用"),
+      "wa.catalogue": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想索取最新产品目录及价格")
     }
   };
 

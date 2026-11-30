@@ -1,6 +1,6 @@
 # Publishing soybar.com.my
 
-Files: `index.html` (home page), `privacy.html` (privacy notice in English and Bahasa Malaysia), and the `assets` folder (logo, product photo, icons, styles). Keep the folder structure as it is.
+Pages: `index.html` (home), `about.html` (company background), `products.html`, `contact.html`, `privacy.html` and `terms.html` (both in English and Bahasa Malaysia). The `assets` folder holds the logo, product photo, icons, styles and `i18n.js` (Chinese translations for the 中文 button). Keep the folder structure as it is.
 
 ## 1. GitHub (stores the files)
 1. Sign in to github.com with hq@soybar.com.my.
