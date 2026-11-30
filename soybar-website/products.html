@@ -32,7 +32,7 @@
     </nav>
     <div class="header-actions">
       <a class="btn" href="https://wa.me/60177351167" data-i18n="nav.whatsapp">WhatsApp us</a>
-      <button type="button" class="lang-btn" data-lang-toggle aria-label="切换至中文" lang="zh-Hans">中文</button>
+      <button type="button" class="lang-btn" data-lang-toggle aria-label="切换至中文">中文</button>
     </div>
   </div>
 </header>
@@ -43,67 +43,210 @@
       <p class="eyebrow"><span class="dot" style="background:var(--orange)"></span><span data-i18n="prod.eyebrow">Wholesale supply</span></p>
       <h1 data-i18n="prod.title">Our products</h1>
       <p class="lead" data-i18n="prod.lead">Made fresh in Kuala Lumpur for cafés, restaurants, kopitiams, hotels and food stalls across the Klang Valley.</p>
+      <nav class="cat-nav" aria-label="Product categories">
+        <a href="#soy-milk" data-i18n="cat.soy">Soy milk</a>
+        <a href="#drinks" data-i18n="cat.drinks">Special drinks</a>
+        <a href="#daily-plus" data-i18n="cat.cups">Ready cups</a>
+        <a href="#powder" data-i18n="cat.powder">Premix powder</a>
+        <a href="#syrups" data-i18n="cat.syrup">Syrups</a>
+      </nav>
     </div>
   </section>
 
-  <section class="block">
+  <section class="block cat-block" id="soy-milk">
     <div class="wrap">
-      <div class="product-cards">
-        <div class="product-card" id="soy-milk">
-          <h3><span class="dot" style="background:var(--yellow)"></span><span data-i18n="cat.soy">Soy milk</span></h3>
-          <p data-i18n="prod.soy.p">Made fresh daily. Thin for a lighter drink, Rich for a thick, kaw taste.</p>
-          <ul>
-            <li data-i18n="p.thin">Thin Soymilk · 5kg, 10kg</li>
-            <li data-i18n="p.rich">Rich Soymilk · 5kg, 10kg</li>
-            <li data-i18n="p.black">Green Kernel Black Soy · 5kg, 10kg</li>
-          </ul>
-        </div>
-        <div class="product-card" id="drinks">
-          <h3><span class="dot" style="background:var(--orange)"></span><span data-i18n="cat.drinks">Special drinks</span></h3>
-          <p data-i18n="prod.drinks.p">Traditional herbal drinks, ready to serve chilled.</p>
-          <ul>
-            <li data-i18n="p.amk">Air Mata Kucing · 5L</li>
-            <li data-i18n="p.ginseng">Ginseng Chrysanthemum · 5L</li>
-            <li data-i18n="p.asam">Asam Boi · 5L</li>
-          </ul>
-        </div>
-        <div class="product-card" id="powder">
-          <h3><span class="dot" style="background:var(--teal)"></span><span data-i18n="cat.powder">Premix powder</span></h3>
-          <p data-i18n="prod.powder.p">Make soy pudding and soy drinks in your own kitchen.</p>
-          <ul>
-            <li data-i18n="pw.pudding">Soy Pudding Powder · 1kg, 5kg</li>
-            <li data-i18n="pw.bean">Soy Bean Powder · 1kg</li>
-            <li data-i18n="pw.taufufa">Taufufa Coagulant</li>
-          </ul>
-        </div>
-        <div class="product-card" id="syrups">
-          <h3><span class="dot" style="background:var(--yellow)"></span><span data-i18n="cat.syrup">Syrups</span></h3>
-          <p data-i18n="prod.syrup.p">To sweeten soy milk, taufufa and drinks.</p>
-          <ul>
-            <li data-i18n="s.white">White Sugar · 1.8kg</li>
-            <li data-i18n="s.melaka">Gula Melaka · 1.8kg</li>
-            <li data-i18n="s.ginger">Ginger Sugar · 1.8kg</li>
-          </ul>
-        </div>
+      <div class="cat-head">
+        <h2><span class="dot" style="background:var(--yellow)"></span><span data-i18n="cat.soy">Soy milk</span></h2>
+        <p data-i18n="prod.soy.p">Made fresh daily. Thin for a lighter drink, Rich for a thick, kaw taste.</p>
+      </div>
+      <div class="item-grid">
+        <article class="item">
+          <img src="/assets/products/soymilk-thin.webp" data-i18n-alt="n.thin" alt="Thin Soymilk" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.thin">Thin Soymilk</h3>
+            <p class="alt-name" data-i18n="n.thin.alt">淡豆浆</p>
+            <p class="packs">5kg · 10kg</p>
+          </div>
+        </article>
+        <article class="item">
+          <img src="/assets/products/soymilk-rich.webp" data-i18n-alt="n.rich" alt="Rich Soymilk" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.rich">Rich Soymilk</h3>
+            <p class="alt-name" data-i18n="n.rich.alt">浓豆浆</p>
+            <p class="packs">5kg · 10kg</p>
+          </div>
+        </article>
+        <article class="item">
+          <img src="/assets/products/soymilk-black.webp" data-i18n-alt="n.black" alt="Green Kernel Black Soy Milk" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.black">Green Kernel Black Soy Milk</h3>
+            <p class="alt-name" data-i18n="n.black.alt">青仁黑豆浆</p>
+            <p class="packs">5kg · 10kg</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="block soft" id="daily-plus">
-    <div class="wrap daily">
-      <img src="/assets/soybar-products.webp" data-i18n-alt="hero.alt" alt="Soybar soy milk, soy pudding powder and DAILY+ ready cups" width="919" height="1000" loading="lazy">
-      <div>
-        <p class="eyebrow"><span class="dot" style="background:var(--coral)"></span><span data-i18n="cat.cups">Ready cups</span></p>
-        <h2 data-i18n="prod.daily.title">DAILY+ ready cups</h2>
-        <p data-i18n="prod.daily.p">500ml sealed cups, ready to sell from your chiller. Six flavours:</p>
-        <ul class="flavours">
-            <li data-i18n="c.original">Original Soy Milk</li>
-            <li data-i18n="c.black">Black Soy Milk</li>
-            <li data-i18n="c.cincau">Cincau Soy Milk</li>
-            <li data-i18n="c.ginseng">Ginseng Chrysanthemum</li>
-            <li data-i18n="c.asam">Asam Boi</li>
-            <li data-i18n="c.amk">Air Mata Kucing</li>
-        </ul>
+  <section class="block cat-block" id="drinks">
+    <div class="wrap">
+      <div class="cat-head">
+        <h2><span class="dot" style="background:var(--orange)"></span><span data-i18n="cat.drinks">Special drinks</span></h2>
+        <p data-i18n="prod.drinks.p">Traditional herbal drinks, ready to serve chilled.</p>
+      </div>
+      <div class="item-grid">
+        <article class="item">
+          <img src="/assets/products/drink-air-mata-kucing.webp" data-i18n-alt="n.amk" alt="Air Mata Kucing" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.amk">Air Mata Kucing</h3>
+            <p class="alt-name" data-i18n="n.amk.alt">龙眼罗汉果</p>
+            <p class="packs">5L</p>
+          </div>
+        </article>
+        <article class="item">
+          <img src="/assets/products/drink-ginseng-chrysanthemum.webp" data-i18n-alt="n.ginseng" alt="Ginseng Chrysanthemum" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.ginseng">Ginseng Chrysanthemum</h3>
+            <p class="alt-name" data-i18n="n.ginseng.alt">洋参菊花</p>
+            <p class="packs">5L</p>
+          </div>
+        </article>
+        <article class="item">
+          <img src="/assets/products/drink-asam-boi.webp" data-i18n-alt="n.asam" alt="Asam Boi" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.asam">Asam Boi</h3>
+            <p class="alt-name" data-i18n="n.asam.alt">桔子酸梅</p>
+            <p class="packs">5L</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block cat-block soft" id="daily-plus">
+    <div class="wrap">
+      <div class="cat-head">
+        <h2><span class="dot" style="background:var(--coral)"></span><span data-i18n="prod.daily.title">DAILY+ ready cups</span></h2>
+        <p data-i18n="prod.daily.p2">500ml sealed cups, ready to sell from your chiller. Six flavours.</p>
+      </div>
+      <div class="item-grid">
+        <article class="item">
+          <img src="/assets/products/cup-original.webp" data-i18n-alt="n.c.original" alt="Original Soy Milk" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.c.original">Original Soy Milk</h3>
+            <p class="alt-name" data-i18n="n.c.original.alt">原味豆浆</p>
+            <p class="packs" data-i18n="n.c.original.pack">500ml cup</p>
+          </div>
+        </article>
+        <article class="item">
+          <img src="/assets/products/cup-black-soy.webp" data-i18n-alt="n.c.black" alt="Black Soy Milk" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.c.black">Black Soy Milk</h3>
+            <p class="alt-name" data-i18n="n.c.black.alt">黑豆浆</p>
+            <p class="packs" data-i18n="n.c.black.pack">500ml cup</p>
+          </div>
+        </article>
+        <article class="item">
+          <img src="/assets/products/cup-cincau.webp" data-i18n-alt="n.c.cincau" alt="Cincau Soy Milk" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.c.cincau">Cincau Soy Milk</h3>
+            <p class="alt-name" data-i18n="n.c.cincau.alt">仙草豆浆</p>
+            <p class="packs" data-i18n="n.c.cincau.pack">500ml cup</p>
+          </div>
+        </article>
+        <article class="item">
+          <img src="/assets/products/cup-ginseng-chrysanthemum.webp" data-i18n-alt="n.c.ginseng" alt="Ginseng Chrysanthemum" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.c.ginseng">Ginseng Chrysanthemum</h3>
+            <p class="alt-name" data-i18n="n.c.ginseng.alt">洋参菊花</p>
+            <p class="packs" data-i18n="n.c.ginseng.pack">500ml cup</p>
+          </div>
+        </article>
+        <article class="item">
+          <img src="/assets/products/cup-asam-boi.webp" data-i18n-alt="n.c.asam" alt="Asam Boi" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.c.asam">Asam Boi</h3>
+            <p class="alt-name" data-i18n="n.c.asam.alt">桔子酸梅</p>
+            <p class="packs" data-i18n="n.c.asam.pack">500ml cup</p>
+          </div>
+        </article>
+        <article class="item">
+          <img src="/assets/products/cup-air-mata-kucing.webp" data-i18n-alt="n.c.amk" alt="Air Mata Kucing" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.c.amk">Air Mata Kucing</h3>
+            <p class="alt-name" data-i18n="n.c.amk.alt">龙眼罗汉果</p>
+            <p class="packs" data-i18n="n.c.amk.pack">500ml cup</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block cat-block" id="powder">
+    <div class="wrap">
+      <div class="cat-head">
+        <h2><span class="dot" style="background:var(--teal)"></span><span data-i18n="cat.powder">Premix powder</span></h2>
+        <p data-i18n="prod.powder.p">Make soy pudding and soy drinks in your own kitchen.</p>
+      </div>
+      <div class="item-grid">
+        <article class="item">
+          <img src="/assets/products/powder-soy-pudding.webp" data-i18n-alt="n.pudding" alt="Soy Pudding Powder" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.pudding">Soy Pudding Powder</h3>
+            <p class="alt-name" data-i18n="n.pudding.alt">冰豆花粉</p>
+            <p class="packs">1kg · 5kg</p>
+          </div>
+        </article>
+        <article class="item">
+          <img src="/assets/products/powder-instant-soymilk.webp" data-i18n-alt="n.instant" alt="Instant Soymilk Powder" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.instant">Instant Soymilk Powder</h3>
+            <p class="alt-name" data-i18n="n.instant.alt">即溶豆粉</p>
+            <p class="packs">1kg</p>
+          </div>
+        </article>
+        <article class="item">
+          <img src="/assets/products/powder-taufufa.webp" data-i18n-alt="n.taufufa" alt="Taufufa Coagulant" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.taufufa">Taufufa Coagulant</h3>
+            <p class="alt-name" data-i18n="n.taufufa.alt">豆腐花粉</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block cat-block" id="syrups">
+    <div class="wrap">
+      <div class="cat-head">
+        <h2><span class="dot" style="background:var(--yellow)"></span><span data-i18n="cat.syrup">Syrups</span></h2>
+        <p data-i18n="prod.syrup.p">To sweeten soy milk, taufufa and drinks.</p>
+      </div>
+      <div class="item-grid">
+        <article class="item">
+          <img src="/assets/products/syrup-white-sugar.webp" data-i18n-alt="n.white" alt="White Sugar Syrup" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.white">White Sugar Syrup</h3>
+            <p class="alt-name" data-i18n="n.white.alt">白糖糖浆</p>
+            <p class="packs">1.8kg</p>
+          </div>
+        </article>
+        <article class="item">
+          <img src="/assets/products/syrup-gula-melaka.webp" data-i18n-alt="n.melaka" alt="Gula Melaka Syrup" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.melaka">Gula Melaka Syrup</h3>
+            <p class="alt-name" data-i18n="n.melaka.alt">椰糖糖浆</p>
+            <p class="packs">1.8kg</p>
+          </div>
+        </article>
+        <article class="item">
+          <img src="/assets/products/syrup-ginger.webp" data-i18n-alt="n.ginger" alt="Ginger Sugar Syrup" width="900" height="900" loading="lazy">
+          <div class="item-body">
+            <h3 data-i18n="n.ginger">Ginger Sugar Syrup</h3>
+            <p class="alt-name" data-i18n="n.ginger.alt">姜糖糖浆</p>
+            <p class="packs">1.8kg · 1kg</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
