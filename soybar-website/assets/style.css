@@ -268,3 +268,4 @@ html[lang^="zh"] .big-num,html[lang^="zh"] .big-unit,html[lang^="zh"] .big-extra
 .item .packs{font-size:26px;font-weight:700;padding:8px 20px;margin-top:14px;line-height:1.2}
 @media (max-width:900px){.item .packs{font-size:22px;padding:6px 16px}}
 @media (max-width:420px){.item .packs{font-size:18px;padding:5px 12px}}
+.cat-head p{max-width:760px;line-height:1.7}.cat-head p strong{color:var(--ink)}
