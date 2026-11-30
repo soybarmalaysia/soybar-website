@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy notice · Soybar Malaysia</title>
+<title data-i18n-title="title.privacy">Privacy notice · Soybar Malaysia</title>
 <meta name="description" content="How SOYBAR (M) SDN. BHD. handles personal data under the Personal Data Protection Act 2010. Notis privasi dalam Bahasa Malaysia dan Bahasa Inggeris.">
 <link rel="canonical" href="https://soybar.com.my/privacy.html">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
@@ -19,14 +19,16 @@
   <div class="wrap">
     <a class="logo" href="/" aria-label="Soybar home"><img src="/assets/soybar-logo.png" alt="Soybar" width="640" height="206"></a>
     <nav class="nav" aria-label="Main">
-      <a class="link" href="/#products">Products</a>
-      <a class="link" href="/#contact">Contact</a>
-      <a class="btn" href="https://wa.me/60177351167">WhatsApp us</a>
+      <a class="link" href="/#products" data-i18n="nav.products">Products</a>
+      <a class="link" href="/#contact" data-i18n="nav.contact">Contact</a>
+      <a class="btn" href="https://wa.me/60177351167" data-i18n="nav.whatsapp">WhatsApp us</a>
+      <button type="button" class="lang-btn" data-lang-toggle aria-label="切换至中文" lang="zh-Hans">中文</button>
     </nav>
   </div>
 </header>
 
 <main class="wrap doc">
+  <p class="zh-note" data-i18n="privacy.zhnote" lang="zh-Hans"></p>
   <article id="en" lang="en">
     <h1>Privacy notice</h1>
     <p class="meta">SOYBAR (M) SDN. BHD. (202201040673 (1486370-H)) · Last updated 28 November 2026</p>
@@ -135,9 +137,10 @@
 <footer class="site-footer">
   <div class="wrap">
     <img src="/assets/soybar-logo.png" alt="Soybar" width="640" height="206">
-    <span>© 2026 SOYBAR (M) SDN. BHD. (202201040673) · <a href="/">Home</a></span>
+    <span>© 2026 SOYBAR (M) SDN. BHD. (202201040673) · <a href="/" data-i18n="footer.home">Home</a></span>
   </div>
 </footer>
 
+<script src="/assets/i18n.js"></script>
 </body>
 </html>
