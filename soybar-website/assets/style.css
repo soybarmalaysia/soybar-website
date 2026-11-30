@@ -263,3 +263,8 @@ html[lang^="zh"] .big-num,html[lang^="zh"] .big-unit,html[lang^="zh"] .big-extra
 .big-num{background:none;color:inherit}
 .big-num [data-count]{background:linear-gradient(90deg,var(--yellow) 0%,var(--orange) 50%,var(--coral) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .big-num .plus{color:var(--teal)}
+
+/* pack size labels 2x larger */
+.item .packs{font-size:26px;font-weight:700;padding:8px 20px;margin-top:14px;line-height:1.2}
+@media (max-width:900px){.item .packs{font-size:22px;padding:6px 16px}}
+@media (max-width:420px){.item .packs{font-size:18px;padding:5px 12px}}
