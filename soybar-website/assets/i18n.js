@@ -22,6 +22,11 @@
     "footer.terms": "使用条款",
     "terms.zhnote": "本使用条款目前提供英文及马来文版本。如有任何疑问，欢迎通过 WhatsApp 或电邮联系我们。",
 
+    "big.eyebrow": "Soybar 2026 年",
+    "big.unit": "公升新鲜豆浆",
+    "big.sub": "今年在自家中央厨房生产，配送至巴生谷各地的餐饮业者。",
+    "big.cups": "杯 500ml 的份量",
+    "big.day": "公升，每日平均",
     "facts.litres.n": "44 万公升以上",
     "facts.litres.t": "2026 年供应的豆浆",
 

@@ -234,3 +234,32 @@ html[lang^="zh"] .zh-note{display:block;margin:0 0 32px;padding:14px 18px;border
 @media (max-width:560px){.logo img{height:60px}}
 @media (max-width:420px){.logo img{height:40px}.header-actions .btn{padding:0 14px}}
 @media (max-width:370px){.logo img{height:32px}.header-actions .btn{padding:0 12px;font-size:14px}}
+
+/* big 2026 soy milk stat */
+.big-stat{position:relative;background:#1A1A1A;color:#FFF;text-align:center;padding:84px 0 76px;overflow:hidden}
+.big-stat::before{content:"";position:absolute;inset:0;background:
+ radial-gradient(500px 300px at 10% 0%,rgba(248,208,48,.22),transparent 70%),
+ radial-gradient(500px 300px at 90% 100%,rgba(64,192,176,.22),transparent 70%),
+ radial-gradient(400px 260px at 75% 10%,rgba(240,120,88,.18),transparent 70%);pointer-events:none}
+.big-stat .wrap{position:relative}
+.big-eyebrow{display:inline-block;margin:0;padding:6px 16px;border-radius:999px;background:var(--yellow);color:#1A1A1A;font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+.big-num{margin:18px 0 0;font-family:Nunito,Inter,sans-serif;font-weight:800;line-height:1;letter-spacing:-.03em;
+ font-size:clamp(68px,14vw,188px);font-variant-numeric:tabular-nums;
+ background:linear-gradient(90deg,var(--yellow) 0%,var(--orange) 38%,var(--coral) 68%,var(--teal) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.big-num .plus{font-size:.6em;vertical-align:.45em;margin-left:.04em}
+.big-unit{margin:10px 0 0;font-family:Nunito,Inter,sans-serif;font-weight:800;font-size:clamp(24px,3.2vw,40px)}
+.big-sub{margin:12px auto 0;max-width:560px;color:#CFCFCF;font-size:17px}
+.big-extra{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:34px}
+.big-extra div{min-width:220px;padding:16px 22px;border-radius:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.big-extra strong{display:block;font-family:Nunito,Inter,sans-serif;font-size:28px;font-weight:800;color:var(--yellow)}
+.big-extra div:nth-child(2) strong{color:var(--teal)}
+.big-extra span{color:#DADADA;font-size:14px}
+html[lang^="zh"] .big-num,html[lang^="zh"] .big-unit,html[lang^="zh"] .big-extra strong{font-family:Inter,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif}
+/* numbers strip now has three items */
+.facts .wrap{grid-template-columns:repeat(3,1fr)}
+.facts .fact:nth-child(1){background:var(--orange)}.facts .fact:nth-child(2){background:var(--coral)}.facts .fact:nth-child(3){background:var(--teal)}
+@media (max-width:900px){.facts .wrap{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.facts .wrap{grid-template-columns:1fr}.big-stat{padding:60px 0 56px}.big-extra div{min-width:0;flex:1 1 140px}}
+.big-num{background:none;color:inherit}
+.big-num [data-count]{background:linear-gradient(90deg,var(--yellow) 0%,var(--orange) 50%,var(--coral) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.big-num .plus{color:var(--teal)}
