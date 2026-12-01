@@ -154,7 +154,7 @@
 
     "nav.products": "产品",
     "nav.contact": "联系我们",
-    "nav.whatsapp": "WhatsApp 联系",
+    "nav.whatsapp": "立即咨询",
 
     "hero.eyebrow": "B2B 食品饮料制造商",
     "hero.title": "您的一站式饮品供应伙伴。",
