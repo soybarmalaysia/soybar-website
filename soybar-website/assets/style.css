@@ -466,3 +466,16 @@ html[lang^="zh"] .mvp-label{letter-spacing:.02em}
 .ms-dark .tl-photo img{transition:transform .5s ease}
 .ms-dark .tl-photo:hover img{transform:scale(1.03)}
 @media (prefers-reduced-motion:reduce){.rv-ready .rv{opacity:1;transform:none;transition:none}}
+
+/* kitchen photos */
+.kit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.kit-grid figure,.how-grid figure{margin:0}
+.kit-grid img,.how-grid img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;box-shadow:0 6px 20px rgba(0,0,0,.1)}
+.kit-grid figcaption,.how-grid figcaption{margin-top:8px;font-size:14px;color:var(--muted)}
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.how-grid figcaption b{display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--orange);color:#fff;align-items:center;justify-content:center;font-size:13px;margin-right:6px}
+.page-photo{margin:24px 0 0;max-width:420px}
+.page-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;box-shadow:0 6px 20px rgba(0,0,0,.1)}
+.page-photo figcaption{margin-top:6px;font-size:13px;color:var(--muted)}
+@media (max-width:900px){.kit-grid{grid-template-columns:repeat(2,1fr)}.how-grid{grid-template-columns:1fr 1fr 1fr;gap:10px}}
+@media (max-width:560px){.how-grid{grid-template-columns:1fr}.how-grid img{aspect-ratio:4/3}}
