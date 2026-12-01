@@ -521,3 +521,5 @@ html[lang^="zh"] .mvp-label{letter-spacing:.02em}
 .founder-quote figcaption{margin-top:20px;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
 @media (max-width:560px){.founder-quote{padding:28px 24px}.fq-zh{font-size:32px}.fq-en{font-size:18px}}
 html[lang^="zh"] .fq-en{display:none}
+.fq-by{display:flex;align-items:center;gap:14px}
+.fq-by img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--teal);flex:none}
