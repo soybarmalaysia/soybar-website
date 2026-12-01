@@ -422,3 +422,7 @@ html[lang^="zh"] .mvp-label{letter-spacing:.02em}
 .item-grid.one{grid-template-columns:minmax(0,420px)}
 .cat-head .more,.item .more{display:inline-block;margin-top:10px;font-weight:700;color:var(--orange);text-decoration:none}
 .item .more{margin-top:14px}
+.press-photo.two{display:grid;grid-template-rows:auto auto;gap:4px;background:#FFF}
+.press-photo.two img{height:auto;aspect-ratio:auto}
+.press-card.has-photo{align-items:stretch}
+.press-photo.two figcaption{position:static;background:none;color:var(--muted);padding:6px 12px 8px;border-radius:0;font-size:12px}

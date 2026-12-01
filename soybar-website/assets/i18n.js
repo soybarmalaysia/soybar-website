@@ -145,6 +145,7 @@
     "media.1.date": "2022 年 4 月 4 日",
     "media.1.sum": "报道 Soybar 如何在疫情期间创立，并通过巴生谷各地茶餐室的豆浆和豆花摊位逐步发展。",
     "media.1.alt": "Soybar 两位创办人在豆浆豆花摊位前，获东方日报报道",
+    "media.1.alt2": "东方日报报道 Soybar 的专题横幅",
     "media.1.credit": "图片：东方日报",
     "media.read": "阅读报道 →",
     "about.journey": "公司里程碑",
