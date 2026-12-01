@@ -333,3 +333,4 @@ html[lang^="zh"] .big-num,html[lang^="zh"] .big-unit,html[lang^="zh"] .big-extra
 html[lang^="zh"] .mvp-label{letter-spacing:.02em}
 @media (max-width:900px){.mvp{grid-template-columns:1fr;gap:16px}}
 .mvp-card p.mvp-label{margin:0 0 14px}
+.timeline .tl-title{margin:2px 0 4px;font-family:Nunito,Inter,sans-serif;font-weight:800;font-size:18px;color:var(--ink)}
