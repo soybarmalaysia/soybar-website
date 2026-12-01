@@ -288,3 +288,4 @@ html[lang^="zh"] .big-num,html[lang^="zh"] .big-unit,html[lang^="zh"] .big-extra
 .hero-tag{font-size:clamp(15px,1.4vw,17.5px)}
 .big-extra .upto{font-size:.5em;font-weight:700;color:#DADADA;letter-spacing:.02em;vertical-align:.25em}
 .big-extra strong span{font-size:inherit;color:inherit}
+.big-num{margin-top:0}
