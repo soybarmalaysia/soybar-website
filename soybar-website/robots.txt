@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://soybar.com.my/sitemap.xml
