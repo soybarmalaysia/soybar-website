@@ -5,7 +5,7 @@
   var SEL = [
     '.page-head .wrap > *', '.cat-head', '.item', '.sol-feature', '.sol-card', '.why-card',
     '.timeline li', '.story > *', '.mvp-card', '.press-card', '.partner-form', '.contact dl', '.contact .map',
-    '.values > div', '.facts-inline .fact', '.sample', '.dp-tiers', '.cards .card', '.steps > *', '.big-extra > div', '.kit-grid figure', '.how-grid figure', '.page-photo'
+    '.values > div', '.facts-inline .fact', '.sample', '.dp-tiers', '.cards .card', '.steps > *', '.big-extra > div', '.kit-grid figure', '.how-grid figure', '.page-photo', '.home-video'
   ].join(',');
   var els = Array.prototype.slice.call(document.querySelectorAll(SEL));
   var groups = new Map();
