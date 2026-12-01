@@ -86,6 +86,14 @@
         </div>
         <p class="pf-error" role="alert" hidden data-i18n="pf.err">Please fill in all the fields.</p>
         <button class="btn pf-btn" type="submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path></svg><span data-i18n="pf.btn">Enquire via WhatsApp</span></button>
+        <div class="pf-qr" id="pf-qr" hidden>
+          <canvas width="320" height="320" aria-label="QR code to send your enquiry on WhatsApp"></canvas>
+          <div>
+            <strong data-i18n="pf.qr.t">Scan to Send from Your Phone</strong>
+            <p data-i18n="pf.qr.p">Open your phone camera and point it at this code. WhatsApp will open on your phone with your details ready. Just press Send.</p>
+            <a class="pf-qr-desk" href="#" data-i18n="pf.qr.desk">Or continue on this computer →</a>
+          </div>
+        </div>
         <p class="pf-note" data-i18n="pf.note">Your details are not stored on this website. They are only sent when you press Send in WhatsApp.</p>
       </form>
     </div>
@@ -121,6 +129,7 @@
   </div>
 </footer>
 
+<script src="/assets/qrcode.js"></script>
 <script src="/assets/i18n.js"></script>
 <script>
 (function(){var f=document.getElementById('partner-form');if(!f)return;
@@ -134,7 +143,14 @@ var ts=f.elements['type'];var type=ts.options[ts.selectedIndex].text;
 var L=zh?['你好 Soybar，我想成为商业伙伴。','商家名称','联系人','电话','业务类型','地点','门店数量']
        :["Hi Soybar, I'd like to become a business partner.",'Business name','Contact person','Phone','Business type','Location','Number of outlets'];
 var msg=L[0]+'\n\n'+L[1]+': '+g('biz')+'\n'+L[2]+': '+g('name')+'\n'+L[3]+': '+g('phone')+'\n'+L[4]+': '+type+'\n'+L[5]+': '+(function(){var l=f.elements['loc'];return l.options[l.selectedIndex].text;})()+'\n'+L[6]+': '+g('outlets');
-window.location.href='https://wa.me/60177351167?text='+encodeURIComponent(msg);});})();
+var url='https://wa.me/60177351167?text='+encodeURIComponent(msg);
+var desktop=!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)&&!(navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent));
+if(!desktop||!window.SoybarQR){window.location.href=url;return;}
+var box=document.getElementById('pf-qr');var q=new SoybarQR(-1,SoybarQR.ECL.L);q.addData(url);q.make();
+var n=q.getModuleCount(),cv=box.querySelector('canvas'),m=Math.max(4,Math.floor(300/(n+8))),dpr=Math.max(1,Math.round(window.devicePixelRatio||1)),scale=m*dpr,sz=(n+8)*scale;
+cv.width=cv.height=sz;cv.style.width=cv.style.height=((n+8)*m)+'px';var c=cv.getContext('2d');c.fillStyle='#fff';c.fillRect(0,0,sz,sz);c.fillStyle='#111';
+for(var r=0;r<n;r++)for(var k=0;k<n;k++)if(q.isDark(r,k))c.fillRect((k+4)*scale,(r+4)*scale,scale,scale);
+box.querySelector('.pf-qr-desk').setAttribute('href',url);box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'center'});});})();
 </script>
 
 </body>

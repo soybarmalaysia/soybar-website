@@ -405,3 +405,10 @@ html[lang^="zh"] .mvp-label{letter-spacing:.02em}
 .pf-note{margin:12px 0 0;font-size:13px;color:var(--muted);text-align:center}
 @media (max-width:640px){.partner-form{padding:26px 20px}.pf-grid{grid-template-columns:1fr}}
 #partner-form{scroll-margin-top:130px}
+.pf-qr{margin-top:22px;display:flex;gap:26px;align-items:center;padding:22px;border-radius:20px;background:#E8F4EA;border:1.5px solid #CFE7D5}
+.pf-qr[hidden]{display:none}
+.pf-qr canvas{flex:none;border-radius:12px;background:#FFF;image-rendering:pixelated}
+.pf-qr strong{font-size:19px;color:#17703A}
+.pf-qr p{margin:8px 0 0;color:var(--body);line-height:1.6}
+.pf-qr-desk{display:inline-block;margin-top:14px;font-weight:700;color:var(--ink)}
+@media (max-width:900px){.pf-qr{flex-direction:column;align-items:flex-start}}
