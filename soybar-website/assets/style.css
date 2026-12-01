@@ -483,3 +483,6 @@ html[lang^="zh"] .mvp-label{letter-spacing:.02em}
 .home-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:20px;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.15)}
 .home-video figcaption{margin-top:8px;font-size:14px;color:var(--muted)}
 .home-video{max-width:880px}
+.home-video.center{margin:0 auto;max-width:880px}
+.home-video.center figcaption{text-align:center}
+.video-block{padding-bottom:0}
