@@ -509,3 +509,15 @@ html[lang^="zh"] .mvp-label{letter-spacing:.02em}
 .item .packs{max-width:100%;flex-wrap:wrap;row-gap:0;box-sizing:border-box}
 .item .packs .sz{white-space:nowrap}
 @media (max-width:560px){.item .packs{gap:6px}}
+
+/* Service commitment + founder quote */
+.founder-quote{margin:40px 0 0;background:#1A1A1A;color:#E6E6E6;border-radius:24px;padding:40px 44px;border-left:8px solid var(--yellow);position:relative;overflow:hidden}
+.founder-quote::after{content:"\201C";position:absolute;right:28px;top:-30px;font:800 200px/1 Nunito,Georgia,serif;color:rgba(248,208,48,.12)}
+.founder-quote blockquote{margin:0}
+.fq-zh{margin:0;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;font-weight:800;font-size:44px;letter-spacing:.12em;color:var(--yellow)}
+.fq-en{margin:8px 0 0;font-family:Nunito,Inter,sans-serif;font-weight:800;font-size:22px;color:#FFF}
+.fq-en:empty{display:none}
+.fq-body{margin:16px 0 0;max-width:720px;font-size:16.5px;line-height:1.7;color:#CFCFCF}
+.founder-quote figcaption{margin-top:20px;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+@media (max-width:560px){.founder-quote{padding:28px 24px}.fq-zh{font-size:32px}.fq-en{font-size:18px}}
+html[lang^="zh"] .fq-en{display:none}
