@@ -23,12 +23,13 @@
     "terms.zhnote": "本使用条款目前提供英文及马来文版本。如有任何疑问，欢迎通过 WhatsApp 或电邮联系我们。",
 
     "big.eyebrow": "2026 年 1 月至 11 月",
-    "big.unit": "公升新鲜豆浆",
+    "big.unit": "公升豆浆（2026 年至今供应量）",
     "big.sub": "2026 年 1 月至 11 月，在自家中央厨房新鲜生产，配送至巴生谷各地的餐饮业者。",
-    "big.cups": "家合作店铺",
-    "big.day": "公升，每日产量",
+    "big.cups": "家餐饮门店",
+    "big.upto": "高达",
+    "big.day": "公升每日产能",
     "facts.litres.n": "406,614 公升",
-    "facts.litres.t": "2026 年 1 月至 11 月供应的豆浆",
+    "facts.litres.t": "2026 年至今豆浆供应量",
 
     "home.allproducts": "查看全部产品 →",
     "home.cat.soy": "淡豆浆、浓豆浆及黑豆浆，5kg 和 10kg 包装。",
@@ -90,11 +91,11 @@
     "hero.alt": "Soybar 豆浆、凉茶饮品、DAILY+ 即饮杯装、预拌粉及糖浆",
 
     "facts.shops.n": "508 家",
-    "facts.shops.t": "我们供应的店铺",
+    "facts.shops.t": "服务中的餐饮门店",
     "facts.days.n": "每周 6 天",
-    "facts.days.t": "固定路线配送",
+    "facts.days.t": "定时定线配送",
     "facts.area.n": "巴生谷",
-    "facts.area.t": "全区配送",
+    "facts.area.t": "专属冷链配送",
 
     "products.title": "我们的产品",
     "products.sub": "供应咖啡馆、餐厅、咖啡店、酒店和小贩摊位。",
