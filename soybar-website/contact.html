@@ -49,8 +49,8 @@
   <section class="block">
     <div class="wrap">
       <form class="partner-form" id="partner-form" novalidate>
-        <h2 data-i18n="pf.t">Become a Soybar Business Partner</h2>
-        <p class="pf-sub" data-i18n="pf.p">Fill in your details and press the button. WhatsApp will open with your details ready to send to our HQ, and our team will get back to you.</p>
+        <h2 data-i18n="pf.t">Open a Wholesale Account</h2>
+        <p class="pf-sub" data-i18n="pf.p">Running a kopitiam, café, restaurant, canteen or chain? Fill in your details and press the button. WhatsApp will open with your details ready to send to our HQ, and our team will get back to you with prices and delivery details.</p>
         <div class="pf-grid">
           <label class="pf-full"><span data-i18n="pf.biz">Business Name</span>
             <input name="biz" type="text" required autocomplete="organization" placeholder="Company / Restaurant name" data-i18n-ph="pf.biz.ph"></label>
@@ -140,8 +140,8 @@ if(!g('biz')||!g('name')||!g('phone')||!g('type')||!g('loc')){err.hidden=false;r
 err.hidden=true;
 var zh=document.documentElement.lang.indexOf('zh')===0;
 var ts=f.elements['type'];var type=ts.options[ts.selectedIndex].text;
-var L=zh?['你好 Soybar，我想成为商业伙伴。','商家名称','联系人','电话','业务类型','地点','门店数量']
-       :["Hi Soybar, I'd like to become a business partner.",'Business name','Contact person','Phone','Business type','Location','Number of outlets'];
+var L=zh?['你好 Soybar，我想开通批发账户。','商家名称','联系人','电话','业务类型','地点','门店数量']
+       :["Hi Soybar, I'd like to open a wholesale account.",'Business name','Contact person','Phone','Business type','Location','Number of outlets'];
 var msg=L[0]+'\n\n'+L[1]+': '+g('biz')+'\n'+L[2]+': '+g('name')+'\n'+L[3]+': '+g('phone')+'\n'+L[4]+': '+type+'\n'+L[5]+': '+(function(){var l=f.elements['loc'];return l.options[l.selectedIndex].text;})()+'\n'+L[6]+': '+g('outlets');
 var url='https://wa.me/60177351167?text='+encodeURIComponent(msg);
 var desktop=!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)&&!(navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent));
