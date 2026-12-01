@@ -455,3 +455,14 @@ html[lang^="zh"] .mvp-label{letter-spacing:.02em}
  .ms-dark .timeline .year{display:block}
  .ms-dark .tl-photo{margin-top:20px}
 }
+
+/* scroll reveal */
+.rv-ready .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv-ready .rv.rv-left{transform:translateX(-36px)}
+.rv-ready .rv.rv-right{transform:translateX(36px)}
+.rv-ready .rv.rv-in{opacity:1;transform:none}
+.item,.sol-card,.why-card,.mvp-card,.card{transition:box-shadow .25s ease,transform .25s ease}
+.rv-ready .rv.rv-in.item:hover,.rv-ready .rv.rv-in.sol-card:hover,.rv-ready .rv.rv-in.why-card:hover,.rv-ready .rv.rv-in.mvp-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,.12)}
+.ms-dark .tl-photo img{transition:transform .5s ease}
+.ms-dark .tl-photo:hover img{transform:scale(1.03)}
+@media (prefers-reduced-motion:reduce){.rv-ready .rv{opacity:1;transform:none;transition:none}}
