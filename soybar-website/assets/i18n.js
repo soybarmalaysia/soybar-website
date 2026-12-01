@@ -291,6 +291,28 @@
     "sample.p": "欢迎预约试用，我们会把产品带到您的店里。",
     "sample.btn": "申请试用",
 
+    "pf.t": "成为 Soybar 商业伙伴",
+    "pf.p": "填写资料后按下按钮，WhatsApp 会自动打开并带上您的资料，发送给我们总部，我们的团队会尽快联系您。",
+    "pf.biz": "商家名称",
+    "pf.biz.ph": "公司 / 餐厅名称",
+    "pf.name": "联系人",
+    "pf.name.ph": "您的名字",
+    "pf.phone": "电话号码",
+    "pf.type": "业务类型",
+    "pf.choose": "请选择",
+    "pf.loc": "营业地点",
+    "pf.loc.ph": "地区 / 邮区编号",
+    "pf.outlets": "门店数量",
+    "pf.err": "请填写所有栏位。",
+    "pf.btn": "通过 WhatsApp 咨询",
+    "pf.note": "您的资料不会储存在本网站，只有在您于 WhatsApp 按下发送时才会传送。",
+    "bt.kopitiam": "咖啡店 / 小贩摊位",
+    "bt.cafe": "餐厅 / 咖啡馆",
+    "bt.retail": "零售商 / 便利店",
+    "bt.canteen": "企业 / 工厂食堂",
+    "bt.hotel": "酒店 / 餐饮承办",
+    "bt.chain": "连锁餐厅 / 多门店",
+    "bt.other": "其他",
     "contact.title": "联系我们",
     "contact.hours": "星期一至星期六，早上 8 点至下午 5 点。",
     "contact.company": "公司",
@@ -344,6 +366,12 @@
       if (el._enAlt === undefined) el._enAlt = el.getAttribute("alt");
       var k = el.getAttribute("data-i18n-alt");
       el.setAttribute("alt", zh && ZH[k] ? ZH[k] : el._enAlt);
+    });
+
+    document.querySelectorAll("[data-i18n-ph]").forEach(function (el) {
+      if (el._enPh === undefined) el._enPh = el.getAttribute("placeholder");
+      var k = el.getAttribute("data-i18n-ph");
+      el.setAttribute("placeholder", zh && ZH[k] ? ZH[k] : el._enPh);
     });
 
     document.querySelectorAll("[data-i18n-href]").forEach(function (el) {
