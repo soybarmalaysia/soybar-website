@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://soybar.com.my/sitemap.xml
+Sitemap: https://www.soybar.com.my/sitemap.xml
