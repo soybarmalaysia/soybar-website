@@ -73,7 +73,11 @@
               <option value="other" data-i18n="bt.other">Other</option>
             </select></label>
           <label><span data-i18n="pf.loc">Business Location</span>
-            <input name="loc" type="text" required autocomplete="address-level2" placeholder="Area / Postcode" data-i18n-ph="pf.loc.ph"></label>
+            <select name="loc" required>
+              <option value="" data-i18n="pf.choose">Please choose</option>
+              <option value="kv" data-i18n="pf.loc.kv">Klang Valley</option>
+              <option value="out" data-i18n="pf.loc.out">Outstation</option>
+            </select></label>
           <label><span data-i18n="pf.outlets">Number of Outlets</span>
             <select name="outlets">
               <option>1</option>
@@ -133,7 +137,7 @@ var zh=document.documentElement.lang.indexOf('zh')===0;
 var ts=f.elements['type'];var type=ts.options[ts.selectedIndex].text;
 var L=zh?['你好 Soybar，我想成为商业伙伴。','商家名称','联系人','电话','业务类型','地点','门店数量']
        :["Hi Soybar, I'd like to become a business partner.",'Business name','Contact person','Phone','Business type','Location','Number of outlets'];
-var msg=L[0]+'\n\n'+L[1]+': '+g('biz')+'\n'+L[2]+': '+g('name')+'\n'+L[3]+': '+g('phone')+'\n'+L[4]+': '+type+'\n'+L[5]+': '+g('loc')+'\n'+L[6]+': '+g('outlets');
+var msg=L[0]+'\n\n'+L[1]+': '+g('biz')+'\n'+L[2]+': '+g('name')+'\n'+L[3]+': '+g('phone')+'\n'+L[4]+': '+type+'\n'+L[5]+': '+(function(){var l=f.elements['loc'];return l.options[l.selectedIndex].text;})()+'\n'+L[6]+': '+g('outlets');
 window.location.href='https://wa.me/60177351167?text='+encodeURIComponent(msg);});})();
 </script>
 
