@@ -378,3 +378,14 @@ html[lang^="zh"] .mvp-label{letter-spacing:.02em}
 #daily-plus .dp-line{color:#17703A}
 #daily-plus .item .packs{background:#E8F4EA}
 #daily-plus .dp-sub{color:var(--body)}
+
+/* why partner with soybar */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.why-card{background:#FFF;border-radius:20px;padding:26px 26px 28px;box-shadow:0 3px 16px rgba(0,0,0,.07)}
+.why-icon{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:16px;background:var(--t-yellow);color:#1A1A1A}
+.why-card:nth-child(2) .why-icon{background:var(--t-orange)}.why-card:nth-child(3) .why-icon{background:var(--t-coral)}
+.why-card:nth-child(4) .why-icon{background:var(--t-teal)}.why-card:nth-child(5) .why-icon{background:var(--t-orange)}.why-card:nth-child(6) .why-icon{background:var(--t-coral)}
+.why-card h3{margin-top:18px;font-size:19px}
+.why-card p{margin:8px 0 0;color:var(--body);line-height:1.6}
+@media (max-width:900px){.why-grid{grid-template-columns:repeat(2,1fr);gap:16px}}
+@media (max-width:560px){.why-grid{grid-template-columns:1fr}}
