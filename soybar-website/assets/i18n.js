@@ -280,7 +280,7 @@
     "dp.cups": "杯",
     "dp.tier.btn": "询问分级价格",
     "cat.powder.h": "商用预拌粉及甜品原料",
-    "cat.syrup.h": "商用糖浆",
+    "cat.syrup.h": "糖浆",
     "n.thin": "淡豆浆 — B 级",
     "n.thin.alt": "Classic Soy Milk — Grade B",
     "n.rich": "浓豆浆 — A 级",
