@@ -498,3 +498,14 @@ html[lang^="zh"] .mvp-label{letter-spacing:.02em}
 .item .packs{line-height:1.2}
 .item .packs small{line-height:1;vertical-align:baseline}
 .pack-list{align-items:flex-start}
+
+/* prices on product cards */
+.item .packs{display:inline-flex;align-items:baseline;gap:8px}
+.item .packs .pr{font-weight:800;color:var(--orange);font-size:.92em}
+.item .packs .pr.ask{color:var(--muted);font-weight:700}
+.dailyplus .item .packs .pr,#daily-plus .item .packs .pr{color:#17703A}
+.tier em{font-style:normal;font-weight:800;color:#17703A;margin-left:4px}
+.price-note{margin:10px 0 0;font-size:14px;color:var(--muted)}
+.item .packs{max-width:100%;flex-wrap:wrap;row-gap:0;box-sizing:border-box}
+.item .packs .sz{white-space:nowrap}
+@media (max-width:560px){.item .packs{gap:6px}}
