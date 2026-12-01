@@ -426,3 +426,6 @@ html[lang^="zh"] .mvp-label{letter-spacing:.02em}
 .press-photo.two img{height:auto;aspect-ratio:auto}
 .press-card.has-photo{align-items:stretch}
 .press-photo.two figcaption{position:static;background:none;color:var(--muted);padding:6px 12px 8px;border-radius:0;font-size:12px}
+.tl-photo{margin:14px 0 0;max-width:340px}
+.tl-photo img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 3px 14px rgba(0,0,0,.1)}
+.tl-photo figcaption{margin-top:6px;font-size:13px;color:var(--muted)}
