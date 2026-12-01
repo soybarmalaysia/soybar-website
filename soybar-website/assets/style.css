@@ -316,3 +316,20 @@ html[lang^="zh"] .big-num,html[lang^="zh"] .big-unit,html[lang^="zh"] .big-extra
 .sol-feature-body>p.sol-badge{color:#1A1A1A;font-size:13px;margin:0}
 @media (max-width:560px){.nav{gap:14px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.nav::-webkit-scrollbar{display:none}.nav .link{font-size:14px;white-space:nowrap}}
 @media (max-width:370px){.nav{gap:11px}.nav .link{font-size:13.5px}}
+
+/* about: story + mission/vision/philosophy */
+.story{max-width:780px}
+.story h2{margin-bottom:18px}
+.story p{font-size:17px;line-height:1.75;margin:0 0 16px;color:var(--body)}
+.story-quote{margin:28px 0 0;padding:22px 26px;border-left:5px solid var(--orange);background:var(--t-yellow,#FFF1BC);border-radius:0 16px 16px 0;font-family:Nunito,Inter,sans-serif;font-weight:800;font-size:clamp(19px,2vw,23px);line-height:1.5;color:var(--ink)}
+.mvp{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.mvp-card{background:#FFF;border-radius:20px;padding:28px;box-shadow:0 3px 16px rgba(0,0,0,.07);border-top:5px solid var(--yellow)}
+.mvp-card:nth-child(2){border-top-color:var(--orange)}
+.mvp-card.dark{background:#1A1A1A;color:#E6E6E6;border-top-color:var(--teal)}
+.mvp-label{margin:0 0 12px;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mvp-card.dark .mvp-label{color:var(--teal)}
+.mvp-card p{margin:0;font-size:16.5px;line-height:1.65}
+.mvp-big{font-family:Nunito,Inter,sans-serif;font-weight:800;font-size:26px!important;line-height:1.25!important;color:var(--yellow);margin-bottom:12px!important}
+html[lang^="zh"] .mvp-label{letter-spacing:.02em}
+@media (max-width:900px){.mvp{grid-template-columns:1fr;gap:16px}}
+.mvp-card p.mvp-label{margin:0 0 14px}
