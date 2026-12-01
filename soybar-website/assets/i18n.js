@@ -79,11 +79,14 @@
     "nav.contact": "联系我们",
     "nav.whatsapp": "WhatsApp 联系",
 
-    "hero.eyebrow": "Soybar Malaysia · 吉隆坡",
-    "hero.title": "您值得信赖的新鲜饮品供应伙伴。",
-    "hero.lead": "我们在吉隆坡自家生产新鲜豆浆和凉茶饮品，供应巴生谷各地的咖啡馆、餐厅、咖啡店、酒店和小贩摊位，同时提供即饮杯装、预拌粉和糖浆。",
+    "hero.eyebrow": "B2B 食品饮料制造商",
+    "hero.title": "您的一站式饮品供应伙伴。",
+    "hero.tag": "中央化生产 · 品质稳定 · 配送可靠",
+    "hero.lead": "Soybar 是马来西亚食品饮料制造商，专注生产新鲜豆浆、传统凉茶饮品、即饮产品、预拌粉及糖浆。",
+    "hero.lead2": "从独立小贩摊位到大型连锁餐饮品牌，我们提供实用、可扩展的饮品供应方案，帮助商家简化运营、保持产品品质一致，专注业务增长。",
+    "hero.sample": "索取产品试用样品",
     "hero.order": "立即 WhatsApp 联系",
-    "hero.see": "查看产品",
+    "hero.see": "浏览我们的产品",
     "hero.alt": "Soybar 豆浆、凉茶饮品、DAILY+ 即饮杯装、预拌粉及糖浆",
 
     "facts.shops.n": "508 家",
@@ -191,7 +194,7 @@
   var LINKS = {
     zh: {
       "wa.order": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想预约"),
-      "wa.sample": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想预约试用"),
+      "wa.sample": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想索取产品试用样品"),
       "wa.catalogue": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想索取最新产品目录及价格")
     }
   };

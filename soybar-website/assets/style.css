@@ -278,3 +278,11 @@ html[lang^="zh"] .big-num,html[lang^="zh"] .big-unit,html[lang^="zh"] .big-extra
 .packs{white-space:nowrap}
 .packs small{font-size:.78em;font-weight:600}
 @media (max-width:420px){.pack-list{gap:6px}.pack-list .packs{font-size:14px;padding:4px 9px}}
+/* hero B2B tagline */
+.hero .eyebrow span[data-i18n="hero.eyebrow"]{text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--ink)}
+.hero-tag{margin:14px 0 0;font-family:Nunito,Inter,sans-serif;font-weight:800;font-size:clamp(17px,1.7vw,20px);color:var(--ink);padding-left:14px;border-left:4px solid var(--orange)}
+.hero .lead+.lead{margin-top:12px}
+.hero .lead{margin-bottom:0}
+.hero .lead+.lead{margin-top:14px}
+.hero .actions{margin-top:28px}
+.hero-tag{font-size:clamp(15px,1.4vw,17.5px)}
