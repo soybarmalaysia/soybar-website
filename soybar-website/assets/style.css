@@ -548,3 +548,5 @@ html[lang^="zh"] .use-label{letter-spacing:.02em}
 @media (max-width:560px){.use-photos{gap:10px}.use-photos figcaption{font-size:12.5px}}
 .use-photos.n4{grid-template-columns:repeat(4,1fr)}
 @media (max-width:560px){.use-photos.n4{grid-template-columns:repeat(2,1fr)}}
+.kit-grid.n3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:900px){.kit-grid.n3{grid-template-columns:repeat(3,1fr);gap:10px}.kit-grid.n3 figcaption{font-size:12.5px}}
