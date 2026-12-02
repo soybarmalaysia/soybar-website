@@ -523,3 +523,26 @@ html[lang^="zh"] .mvp-label{letter-spacing:.02em}
 html[lang^="zh"] .fq-en{display:none}
 .fq-by{display:flex;align-items:center;gap:14px}
 .fq-by img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--teal);flex:none}
+
+/* Solutions by Product */
+.use-list{display:flex;flex-direction:column;gap:28px}
+.use-row{display:grid;grid-template-columns:minmax(280px,1fr) 2fr;gap:32px;align-items:center;background:#FFF;border-radius:24px;padding:28px;box-shadow:0 3px 16px rgba(0,0,0,.07);border-left:8px solid var(--yellow)}
+.use-row.c-orange{border-left-color:var(--orange)}.use-row.c-coral{border-left-color:var(--coral)}.use-row.c-teal{border-left-color:var(--teal)}
+.use-num{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--t-yellow);font-weight:800;font-size:17px}
+.c-orange .use-num{background:var(--t-orange)}.c-coral .use-num{background:var(--t-coral)}.c-teal .use-num{background:var(--t-teal)}
+.use-info h3{margin:14px 0 2px;font-size:22px}
+.use-info h3 a{color:inherit;text-decoration:none}.use-info h3 a:hover{text-decoration:underline}
+.use-info .alt-name{margin:0 0 10px;color:var(--muted)}
+.use-info p{line-height:1.65;color:var(--body)}
+.use-label{margin:16px 0 8px!important;font-weight:700;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)!important}
+.use-chips{display:flex;flex-wrap:wrap;gap:8px}
+.use-chip{padding:7px 14px;border-radius:999px;background:var(--t-yellow);font-weight:700;font-size:14.5px}
+.c-orange .use-chip{background:var(--t-orange)}.c-coral .use-chip{background:var(--t-coral)}.c-teal .use-chip{background:var(--t-teal)}
+.use-photos{display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}
+.use-photos.n2{grid-template-columns:repeat(2,1fr)}
+.use-photos figure{margin:0}
+.use-photos img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px;display:block;background:var(--soft)}
+.use-photos figcaption{margin-top:8px;font-weight:600;font-size:14px;text-align:center;color:var(--body)}
+html[lang^="zh"] .use-label{letter-spacing:.02em}
+@media (max-width:900px){.use-row{grid-template-columns:1fr;gap:20px;padding:22px}}
+@media (max-width:560px){.use-photos{gap:10px}.use-photos figcaption{font-size:12.5px}}
