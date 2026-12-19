@@ -65,8 +65,9 @@
 <main>
   <section class="big-stat" aria-label="Soy milk supplied January to November 2026">
     <div class="wrap">
-      <p class="big-num"><span data-count="406614">406,614</span></p>
-      <p class="big-unit" data-i18n="big.unit">Litres of Soy Milk Supplied in 2026 YTD</p>
+      <p class="big-num"><span data-count="406614" id="litres-last">406,614</span></p>
+      <p class="big-unit" data-i18n="big.unit" id="litres-unit">Litres of Soy Milk Supplied in 2026 YTD</p>
+      <p class="big-now" id="litres-now" hidden><strong data-count="0"></strong> <span></span></p>
       <p class="big-sub" data-i18n="big.sub">Made fresh in our own kitchen and delivered to food businesses across the Klang Valley.</p>
       <div class="big-extra">
         <div><strong data-count="508">508</strong><span data-i18n="big.cups">F&amp;B Outlets Served</span></div>
@@ -211,12 +212,26 @@
 <script src="/assets/animate.js" defer></script>
 <script>
 document.querySelectorAll('[data-count]').forEach(function(el){(function(){
-var target=+el.getAttribute('data-count');
-if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){el._counted=true;return;}
 el.textContent='0';var done=false;
 new IntersectionObserver(function(es,o){es.forEach(function(e){if(!e.isIntersecting||done)return;done=true;o.disconnect();
-var t0=null,d=1800;function step(t){if(!t0)t0=t;var k=Math.min((t-t0)/d,1),v=Math.round(target*(1-Math.pow(1-k,3)));
-el.textContent=v.toLocaleString('en-US');if(k<1)requestAnimationFrame(step);}requestAnimationFrame(step);});},{threshold:.4}).observe(el);})();});
+var t0=null,d=1800;function step(t){if(!t0)t0=t;var k=Math.min((t-t0)/d,1),v=Math.round(el.getAttribute('data-count')*(1-Math.pow(1-k,3)));
+el.textContent=v.toLocaleString('en-US');if(k<1)requestAnimationFrame(step);else el._counted=true;}requestAnimationFrame(step);});},{threshold:.4}).observe(el);})();});
+/* Litres from the portal's Cook Record, from 1 February 2027: last full year big, this year so far below.
+   Until then, or if the portal can't be reached, the text above stays. */
+fetch('https://portal.soybar.com.my/api/litres').then(function(r){return r.json();}).then(function(d){
+if(!d||!d.on||!(d.last.litres>0))return;
+var $=function(i){return document.getElementById(i);},unit=$('litres-unit'),now=$('litres-now'),nowN=now.querySelector('strong'),sec=unit.closest('section');
+function set(el,n){el.setAttribute('data-count',n);if(el._counted)el.textContent=n.toLocaleString('en-US');}
+unit.removeAttribute('data-i18n');
+function words(){var zh=/^zh/i.test(document.documentElement.lang);
+unit.textContent=zh?d.last.year+' 年全年豆浆公升数':'Litres of Soy Milk in '+d.last.year;
+now.querySelector('span').textContent=zh?'公升，'+d.now.year+' 年至今生产':'Litres Made in '+d.now.year+' So Far';
+sec.setAttribute('aria-label',unit.textContent);}
+words();new MutationObserver(words).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+set($('litres-last'),d.last.litres);
+if(d.now.litres>0){now.hidden=false;set(nowN,d.now.litres);}
+}).catch(function(){});
 </script>
 
 </body>

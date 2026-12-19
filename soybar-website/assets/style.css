@@ -553,3 +553,7 @@ html[lang^="zh"] .use-label{letter-spacing:.02em}
 .how-grid.n2{grid-template-columns:repeat(2,1fr);max-width:760px}
 .how-grid.n2 img{aspect-ratio:4/3}
 @media (max-width:900px){.how-grid.n2{grid-template-columns:1fr 1fr}}
+
+.big-now{margin:16px 0 0;font-size:clamp(17px,2vw,22px);font-weight:600;color:#FFF}
+.big-now strong{font-family:Nunito,Inter,sans-serif;font-weight:800;font-size:1.5em;color:var(--yellow);margin-right:.15em}
+.big-now[hidden]{display:none}
