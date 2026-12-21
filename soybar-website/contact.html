@@ -18,6 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/pixel.js" defer></script>
 </head>
 <body>
 
@@ -146,7 +147,9 @@ var L=zh?['你好 Soybar，我想开通批发账户。','商家名称','联系�
 var msg=L[0]+'\n\n'+L[1]+': '+g('biz')+'\n'+L[2]+': '+g('name')+'\n'+L[3]+': '+g('phone')+'\n'+L[4]+': '+type+'\n'+L[5]+': '+(function(){var l=f.elements['loc'];return l.options[l.selectedIndex].text;})()+'\n'+L[6]+': '+g('outlets');
 var url='https://wa.me/60177351167?text='+encodeURIComponent(msg);
 var desktop=!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)&&!(navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent));
-if(!desktop||!window.SoybarQR){window.location.href=url;return;}
+var lead=window.soybarLead||function(next){next();};
+if(!desktop||!window.SoybarQR){lead(function(){window.location.href=url;});return;}
+lead(function(){});
 var box=document.getElementById('pf-qr');var q=new SoybarQR(-1,SoybarQR.ECL.L);q.addData(url);q.make();
 var n=q.getModuleCount(),cv=box.querySelector('canvas'),m=Math.max(4,Math.floor(300/(n+8))),dpr=Math.max(1,Math.round(window.devicePixelRatio||1)),scale=m*dpr,sz=(n+8)*scale;
 cv.width=cv.height=sz;cv.style.width=cv.style.height=((n+8)*m)+'px';var c=cv.getContext('2d');c.fillStyle='#fff';c.fillRect(0,0,sz,sz);c.fillStyle='#111';
