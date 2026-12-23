@@ -117,7 +117,7 @@
     "title.terms": "使用条款 · Soybar Malaysia",
     "desc.about": "Soybar 于 2020 年从吉隆坡一个豆浆小摊起步，如今在自家中央厨房每日新鲜生产豆浆，供应巴生谷各地的餐饮业者。",
     "desc.products": "新鲜豆浆、凉茶饮品、DAILY+ 即饮杯装、预拌粉及糖浆，供应巴生谷餐饮业者。",
-    "desc.contact": "通过 WhatsApp +60 17-735 1167 或 hq@soybar.com.my 联系 Soybar Malaysia。地址：A87, Jalan Tuanku 2, 57100 Kuala Lumpur。",
+    "desc.contact": "通过 WhatsApp +60 12-910 1357 或 hq@soybar.com.my 联系 Soybar Malaysia。地址：A87, Jalan Tuanku 2, 57100 Kuala Lumpur。",
     "desc.privacy": "SOYBAR (M) SDN. BHD. 依据《2010 年个人资料保护法令》处理个人资料的方式。",
     "desc.terms": "soybar.com.my 网站使用条款。",
 
@@ -417,11 +417,11 @@
 
   var LINKS = {
     zh: {
-      "wa.order": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想预约"),
-      "wa.chain": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想洽谈多门店饮品供应"),
-      "wa.daily": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想了解 DAILY+ 批量价格"),
-      "wa.sample": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想索取产品试用样品"),
-      "wa.catalogue": "https://wa.me/60177351167?text=" + encodeURIComponent("你好 Soybar，我想索取最新产品目录及价格")
+      "wa.order": "https://wa.me/60129101357?text=" + encodeURIComponent("你好 Soybar，我想预约"),
+      "wa.chain": "https://wa.me/60129101357?text=" + encodeURIComponent("你好 Soybar，我想洽谈多门店饮品供应"),
+      "wa.daily": "https://wa.me/60129101357?text=" + encodeURIComponent("你好 Soybar，我想了解 DAILY+ 批量价格"),
+      "wa.sample": "https://wa.me/60129101357?text=" + encodeURIComponent("你好 Soybar，我想索取产品试用样品"),
+      "wa.catalogue": "https://wa.me/60129101357?text=" + encodeURIComponent("你好 Soybar，我想索取最新产品目录及价格")
     }
   };
 
