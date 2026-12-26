@@ -1,11 +1,11 @@
 /* Festive themes (Jermie, 21 Dec 2026). Switches by itself on Malaysia time, every year:
-   Christmas  1–26 Dec  → snow, twinkling lights under the header, red & green banner
-   New Year  27 Dec–4 Jan → gold confetti, sparkling header line, gold banner
+   Christmas  1–25 Dec  → snow, twinkling lights under the header, red & green banner
+   New Year  26 Dec–4 Jan → gold confetti, sparkling header line, gold banner
    Any other day it does nothing, so the site goes back to normal by itself. */
 (function () {
   var kl = new Date(Date.now() + (8 * 60 + new Date().getTimezoneOffset()) * 60000);
   var m = kl.getMonth() + 1, d = kl.getDate();
-  var theme = m === 12 && d <= 26 ? "xmas" : (m === 12 && d >= 27) || (m === 1 && d <= 4) ? "ny" : null;
+  var theme = m === 12 && d <= 25 ? "xmas" : (m === 12 && d >= 26) || (m === 1 && d <= 4) ? "ny" : null;
   var force = /[?&]season=(xmas|ny)\b/.exec(location.search); if (force) theme = force[1];
   if (!theme) return;
   var year = m === 12 ? kl.getFullYear() + 1 : kl.getFullYear();
