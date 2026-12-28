@@ -393,6 +393,7 @@ html[lang^="zh"] .mvp-label{letter-spacing:.02em}
 /* partner enquiry form */
 .partner-form{max-width:860px;background:#FFF;border-radius:24px;padding:36px 40px;box-shadow:0 6px 28px rgba(0,0,0,.08);border-top:6px solid var(--orange)}
 .partner-form h2{font-size:clamp(24px,2.6vw,30px)}
+.pf-offer{display:inline-block;margin:12px 0 0;padding:8px 16px;border-radius:14px;background:#FFF1E0;color:#B35F00;font-weight:700;font-size:15px;line-height:1.4}
 .pf-sub{margin:8px 0 0;color:var(--body)}
 .pf-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;margin-top:26px}
 .pf-full{grid-column:1/-1}

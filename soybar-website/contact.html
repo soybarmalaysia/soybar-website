@@ -61,7 +61,7 @@ src="https://www.facebook.com/tr?id=2797879130494517&ev=PageView&noscript=1"
   <section class="page-head">
     <div class="wrap">
       <h1 data-i18n="contact.title">Contact Us</h1>
-      <p class="lead" data-i18n="contact.lead">The fastest way to reach us is WhatsApp. We reply Monday to Saturday, 8am to 5pm.</p>
+      <p class="lead" data-i18n="contact.lead">The fastest way to reach us is WhatsApp. Message us anytime.</p>
     </div>
   </section>
 
@@ -69,30 +69,29 @@ src="https://www.facebook.com/tr?id=2797879130494517&ev=PageView&noscript=1"
     <div class="wrap">
       <form class="partner-form" id="partner-form" novalidate>
         <h2 data-i18n="pf.t">Open a Wholesale Account</h2>
-        <p class="pf-sub" data-i18n="pf.p">Running a kopitiam, café, restaurant, canteen or chain? Fill in your details and press the button. WhatsApp will open with your details ready to send to our HQ, and our team will get back to you with prices and delivery details.</p>
+        <p class="pf-offer" data-i18n="pf.offer">Free sample visit in the Klang Valley · Powders posted anywhere in West Malaysia</p>
+        <p class="pf-sub" data-i18n="pf.p">Running a kopitiam, dessert shop, restaurant, canteen or chain? Choose four details and press the button. WhatsApp opens with them ready to send, and our team will reply with prices and delivery details.</p>
         <div class="pf-grid">
-          <label class="pf-full"><span data-i18n="pf.biz">Business Name</span>
-            <input name="biz" type="text" required autocomplete="organization" placeholder="Company / Restaurant name" data-i18n-ph="pf.biz.ph"></label>
-          <label><span data-i18n="pf.name">Contact Person</span>
-            <input name="name" type="text" required autocomplete="name" placeholder="Your name" data-i18n-ph="pf.name.ph"></label>
-          <label><span data-i18n="pf.phone">Phone Number</span>
-            <input name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="01X-XXXXXXX"></label>
           <label class="pf-full"><span data-i18n="pf.type">Business Type</span>
             <select name="type" required>
               <option value="" data-i18n="pf.choose">Please choose</option>
               <option value="kopitiam" data-i18n="bt.kopitiam">Kopitiam / Food Stall</option>
+              <option value="dessert" data-i18n="bt.dessert">Dessert Shop</option>
+              <option value="hotpot" data-i18n="bt.hotpot">Hot Pot Restaurant</option>
+              <option value="chinese" data-i18n="bt.chinese">Chinese Restaurant</option>
               <option value="cafe" data-i18n="bt.cafe">Restaurant / Café</option>
-              <option value="retail" data-i18n="bt.retail">Retailer / Convenience Store</option>
+              <option value="chain" data-i18n="bt.chain">Restaurant Chain / Multi-Outlet</option>
               <option value="canteen" data-i18n="bt.canteen">Corporate / Factory Canteen</option>
               <option value="hotel" data-i18n="bt.hotel">Hotel / Catering</option>
-              <option value="chain" data-i18n="bt.chain">Restaurant Chain / Multi-Outlet</option>
+              <option value="retail" data-i18n="bt.retail">Retailer / Convenience Store</option>
               <option value="other" data-i18n="bt.other">Other</option>
             </select></label>
           <label><span data-i18n="pf.loc">Business Location</span>
             <select name="loc" required>
               <option value="" data-i18n="pf.choose">Please choose</option>
               <option value="kv" data-i18n="pf.loc.kv">Klang Valley</option>
-              <option value="out" data-i18n="pf.loc.out">Outstation</option>
+              <option value="west" data-i18n="pf.loc.west">Other West Malaysia States</option>
+              <option value="east" data-i18n="pf.loc.east">East Malaysia</option>
             </select></label>
           <label><span data-i18n="pf.outlets">Number of Outlets</span>
             <select name="outlets">
@@ -101,6 +100,18 @@ src="https://www.facebook.com/tr?id=2797879130494517&ev=PageView&noscript=1"
               <option>6–10</option>
               <option>11–20</option>
               <option>20+</option>
+            </select></label>
+          <label class="pf-full"><span data-i18n="pf.prod">Product You're Interested In</span>
+            <select name="prod" required>
+              <option value="" data-i18n="pf.choose">Please choose</option>
+              <option value="soy" data-i18n="pr.soy">Fresh Soy Milk</option>
+              <option value="cups" data-i18n="pr.cups">DAILY+ Ready Cups</option>
+              <option value="herbal" data-i18n="pr.herbal">Herbal Drinks</option>
+              <option value="pudding" data-i18n="n.pudding">Soy Pudding Powder</option>
+              <option value="instant" data-i18n="n.instant">Instant Soy Milk Powder</option>
+              <option value="taufufa" data-i18n="pr.taufufa">Hot Taufufa</option>
+              <option value="syrup" data-i18n="pr.syrup">Syrups</option>
+              <option value="unsure" data-i18n="pr.unsure">Not Sure Yet</option>
             </select></label>
         </div>
         <p class="pf-error" role="alert" hidden data-i18n="pf.err">Please fill in all the fields.</p>
@@ -162,13 +173,13 @@ leadWait=true;setTimeout(function(){leadWait=false;next();},300);}
 f.addEventListener('submit',function(e){e.preventDefault();
 var g=function(n){return (f.elements[n].value||'').trim();};
 var err=f.querySelector('.pf-error');
-if(!g('biz')||!g('name')||!g('phone')||!g('type')||!g('loc')){err.hidden=false;return;}
+if(!g('type')||!g('loc')||!g('prod')){err.hidden=false;return;}
 err.hidden=true;
 var zh=document.documentElement.lang.indexOf('zh')===0;
-var ts=f.elements['type'];var type=ts.options[ts.selectedIndex].text;
-var L=zh?['你好 Soybar，我想开通批发账户。','商家名称','联系人','电话','业务类型','地点','门店数量']
-       :["Hi Soybar, I'd like to open a wholesale account.",'Business name','Contact person','Phone','Business type','Location','Number of outlets'];
-var msg=L[0]+'\n\n'+L[1]+': '+g('biz')+'\n'+L[2]+': '+g('name')+'\n'+L[3]+': '+g('phone')+'\n'+L[4]+': '+type+'\n'+L[5]+': '+(function(){var l=f.elements['loc'];return l.options[l.selectedIndex].text;})()+'\n'+L[6]+': '+g('outlets');
+var txt=function(n){var e=f.elements[n];return e.options[e.selectedIndex].text;};
+var L=zh?['你好 Soybar，我想开通批发账户。','业务类型','地点','门店数量','想了解的产品']
+       :["Hi Soybar, I'd like to open a wholesale account.",'Business type','Location','Number of outlets','Product'];
+var msg=L[0]+'\n\n'+L[1]+': '+txt('type')+'\n'+L[2]+': '+txt('loc')+'\n'+L[3]+': '+g('outlets')+'\n'+L[4]+': '+txt('prod');
 var url='https://wa.me/60129101357?text='+encodeURIComponent(msg);
 var desktop=!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)&&!(navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent));
 if(!desktop||!window.SoybarQR){lead(function(){window.location.href=url;});return;}
